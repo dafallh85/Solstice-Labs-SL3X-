@@ -1,7 +1,22 @@
 {
   "name": "Solstice Labs",
   "symbol": "SL3X",
-  "description": "Solstice Labs (SL3X) is a Solana-based digital token project focused on blockchain innovation and decentralized technology.",
+  "description": "Solstice Labs (SL3X) is a digital token project built on the Solana blockchain, focused on blockchain innovation and decentralized technology.",
+  "image": "https://raw.githubusercontent.com/dafallh85/Solstice-Labs-SL3X-/main/loojo.png",
   "decimals": 9,
-  "image": ""
+  "network": "Solana Mainnet",
+  "chain": "Solana",
+  "mint_address": "G9cjgKDQcKqf8WQ67CS6Mt6n7hAKFidpT2aR87B3H91c",
+  "total_supply": "1000000000",
+  "repository": "https://github.com/dafallh85/Solstice-Labs-SL3X-",
+  "explorer": "https://solscan.io/token/G9cjgKDQcKqf8WQ67CS6Mt6n7hAKFidpT2aR87B3H91c",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/dafallh85/Solstice-Labs-SL3X-/main/loojo.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
 }
